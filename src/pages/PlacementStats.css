@@ -1,0 +1,117 @@
+.text-success {
+  color: var(--color-success);
+}
+
+.salary-distribution {
+  background-color: var(--color-bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.salary-bars-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 250px;
+  padding-bottom: 2rem;
+}
+
+.salary-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  width: 40px;
+  position: relative;
+}
+
+.salary-bar {
+  width: 100%;
+  background-color: #E2E8F0;
+  border-radius: 4px 4px 0 0;
+  transition: all 0.3s ease;
+}
+
+.salary-bar.active {
+  background-color: var(--color-primary);
+}
+
+.salary-bar.active .bar-tag {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-primary);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.salary-label {
+  position: absolute;
+  bottom: -25px;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.top-industries {
+  background-color: var(--color-bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.industry-item {
+  margin-bottom: 1.5rem;
+}
+
+.progress-bg {
+  width: 100%;
+  height: 8px;
+  background-color: #E2E8F0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--color-primary);
+  border-radius: 4px;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.5rem;
+}
+
+.partner-logo {
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #94A3B8;
+  height: 100px;
+  box-shadow: var(--shadow-sm);
+}
+
+.partner-logo.more {
+  background-color: var(--color-bg-surface);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.mt-8 { margin-top: 2rem; }

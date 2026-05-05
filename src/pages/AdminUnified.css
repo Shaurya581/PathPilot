@@ -1,0 +1,67 @@
+.unified-container {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  margin-top: 1.5rem;
+}
+
+.unified-form-section {
+  background-color: #F8FAFC;
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  border: 1px dashed #CBD5E1;
+}
+
+.unified-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.2rem;
+  align-items: end;
+}
+
+.unified-form-group label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #64748B;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.unified-input {
+  padding: 0.8rem 1rem;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.unified-input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 4px var(--color-accent-soft);
+}
+
+.data-table th {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #94A3B8;
+  padding-bottom: 1.2rem;
+  border-bottom: 2px solid #F1F5F9;
+}
+
+.data-table td {
+  padding: 1.2rem 0;
+  border-bottom: 1px solid #F8FAFC;
+  font-size: 0.95rem;
+  color: var(--color-primary);
+}
+
